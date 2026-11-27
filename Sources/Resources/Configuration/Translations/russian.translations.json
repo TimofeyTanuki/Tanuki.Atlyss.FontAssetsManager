@@ -1,0 +1,11 @@
+{
+  "AssetBundle.Duplicate": "Дублирующийся объект \"{0}\" ({1}) в пакете \"{2}\".",
+  "Fallback.InvalidRegex": "Ошибка при чтении регулярного выражения в конфигурации.\n{0}",
+  "Fallback.AssetNotFound": "Объект \"{0}\" из пакета \"{1}\" не найден.\n{2}",
+  "Fallback.InvalidConfiguration": "Ошибка при чтении файла конфигурации.\n{0}\nИсключение:\n{1}\nТрассировка стека:\n{2}",
+  "Replacement.InvalidRegex": "Ошибка при чтении регулярного выражения конфигурации.\n{0}",
+  "Replacement.AssetNotFound": "Объект \"{0}\" из пакета \"{1}\" не найден.\n{2}",
+  "Replacement.InvalidConfiguration": "Ошибка при чтении файла конфигурации.\n{0}\nИсключение:\n{1}\nТрассировка стека:\n{2}",
+  "Debug.TextMeshPro.OnObjectEnabled": "TMP_Text \"{0}\" - {1} - \"{2}\"",
+  "Debug.Text.OnObjectEnabled": "Text \"{0}\" - {1} - \"{2}\""
+}

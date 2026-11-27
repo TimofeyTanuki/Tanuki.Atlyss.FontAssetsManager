@@ -3,26 +3,20 @@ Plugin for Atlyss that customizes fonts and fixes missing Unicode characters. Us
 ## Features
 - Replace unknown characters with codes.
 - Add fallback fonts.
-  - Added fallback set of [Noto Sans](https://fonts.google.com/noto) fonts for Cyrillic, Arabic, Japanese, Traditional Chinese and Korean characters.
+  - Added default fallback set of [Noto Sans](https://fonts.google.com/noto) fonts for Cyrillic, Arabic, Japanese, Traditional Chinese and Korean characters.
 - Replace fonts.
 - Configure replacement and fallback rules using regular expressions.
 ### Configuration
 Plugin configuration<br>
-> `BepInEx/config/9c00d52e-10b8-413f-9ee4-bfde81762442.cfg`
-
-Plugin command configuration<br>
-> `BepInEx/config/Tanuki.Atlyss.FontAssetsManager/{Language}.commands.json`
-
-Plugin translation file<br>
-> `BepInEx/config/Tanuki.Atlyss.FontAssetsManager/{Language}.translations.json`
+> `BepInEx/config/9c00d52e10b8413f9ee4bfde81762442.cfg`
 
 ### Font fallback rules
 Path
-> `BepInEx/config/Tanuki.Atlyss.FontAssetsManager/Fallbacks/*.json`
+> `BepInEx/config/Tanuki.Atlyss.FontAssetsManager/*.fallbacks.json`
 
 Rules from different files can be combined and override or supplement each other. They are read by the plugin in alphabetical order.
 
-Example fallbacks file `100.json`.
+Example fallbacks file `100.replacements.json`.
 ```json
 [
   {
@@ -69,13 +63,13 @@ The `Assets` property contains a list of fallback assets for the specified regul
 Fallbacks are only supported by `TMP_Text` objects.
 ### Replacement rules
 Path
-> `BepInEx/config/Tanuki.Atlyss.FontAssetsManager/Replacements/*.json`
+> `BepInEx/config/Tanuki.Atlyss.FontAssetsManager/*.replacements.json`
 
 Font replacement rules work similarly to fallback rules.
 Replacement rules can only contain one rule at a time with a unique regular expression for objects of type `Text` and `TMP_Text`.
 This means that duplicate regular expressions will override previously read rules.
 
-Example replacements file `100.json`.
+Example replacements file `100.replacements.json`.
 ```json
 [
   {

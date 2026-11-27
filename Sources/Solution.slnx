@@ -1,0 +1,50 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Build.targets" />
+  </Folder>
+  <Folder Name="/Solution Items/Resources/" />
+  <Folder Name="/Solution Items/Resources/AssetBundles/">
+    <File Path="Resources/AssetBundles/tanuki.atlyss.fontassetsmanager.assets.lobster.assetbundle" />
+    <File Path="Resources/AssetBundles/tanuki.atlyss.fontassetsmanager.assets.noto_sans.assetbundle" />
+    <File Path="Resources/AssetBundles/tanuki.atlyss.fontassetsmanager.assets.noto_sans_arabic.assetbundle" />
+    <File Path="Resources/AssetBundles/tanuki.atlyss.fontassetsmanager.assets.noto_sans_japanese.assetbundle" />
+    <File Path="Resources/AssetBundles/tanuki.atlyss.fontassetsmanager.assets.noto_sans_korean.assetbundle" />
+    <File Path="Resources/AssetBundles/tanuki.atlyss.fontassetsmanager.assets.noto_sans_traditional_chinese.assetbundle" />
+    <File Path="Resources/AssetBundles/tanuki.atlyss.fontassetsmanager.assets.unifont.assetbundle" />
+  </Folder>
+  <Folder Name="/Solution Items/Resources/AssetBundles/Meta/">
+    <File Path="Resources/AssetBundles/Meta/Lobster.txt" />
+    <File Path="Resources/AssetBundles/Meta/Noto Sans Arabic.txt" />
+    <File Path="Resources/AssetBundles/Meta/Noto Sans Japanese.txt" />
+    <File Path="Resources/AssetBundles/Meta/Noto Sans Korean.txt" />
+    <File Path="Resources/AssetBundles/Meta/Noto Sans Traditional Chinese.txt" />
+    <File Path="Resources/AssetBundles/Meta/Noto Sans.txt" />
+    <File Path="Resources/AssetBundles/Meta/Unifont.txt" />
+  </Folder>
+  <Folder Name="/Solution Items/Resources/AssetBundles/Meta/Licenses/">
+    <File Path="Resources/AssetBundles/Meta/Licenses/GNU General Public License 3.txt" />
+    <File Path="Resources/AssetBundles/Meta/Licenses/SIL Open Font License 1.1.txt" />
+  </Folder>
+  <Folder Name="/Solution Items/Resources/Configuration/" />
+  <Folder Name="/Solution Items/Resources/Configuration/Fallbacks/">
+    <File Path="Resources/Configuration/Fallbacks/100.fallbacks.json" />
+  </Folder>
+  <Folder Name="/Solution Items/Resources/Configuration/Replacements/">
+    <File Path="Resources/Configuration/Replacements/100.replacements.json.template" />
+    <File Path="Resources/Configuration/Replacements/101.replacements.json.template" />
+  </Folder>
+  <Folder Name="/Solution Items/Resources/Configuration/Translations/">
+    <File Path="Resources/Configuration/Translations/neutral.translations.json" />
+    <File Path="Resources/Configuration/Translations/russian.translations.json" />
+  </Folder>
+  <Folder Name="/Solution Items/Solution/">
+    <File Path="Solution/Build.props" />
+    <File Path="Solution/Output.props" />
+    <File Path="Solution/Package.targets" />
+    <File Path="Solution/Paths.props" />
+    <File Path="Solution/Paths.props.template" />
+    <File Path="Solution/PluginInfo.targets" />
+  </Folder>
+  <Project Path="Tanuki.Atlyss.FontAssetsManager/Tanuki.Atlyss.FontAssetsManager.csproj" />
+</Solution>

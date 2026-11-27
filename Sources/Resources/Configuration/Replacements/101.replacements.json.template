@@ -1,0 +1,25 @@
+[
+  {
+    "Asset": {
+      "Bundle": "tanuki.atlyss.fontassetsmanager.assets.lobster",
+      "Object": "Font"
+    },
+    "Rule":
+    {
+      "Object": ".*",
+      "Font": ".*"
+    }
+  },
+  {
+    "Asset":
+    {
+      "Bundle": "tanuki.atlyss.fontassetsmanager.assets.lobster",
+      "Object": "SDF"
+    },
+    "Rule":
+    {
+      "Object": ".*",
+      "Font": ".*"
+    }
+  }
+]

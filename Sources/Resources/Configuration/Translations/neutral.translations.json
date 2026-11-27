@@ -1,0 +1,11 @@
+{
+  "AssetBundle.Duplicate": "Duplicate object  \"{0}\" ({1}) in asset bundle \"{2}\".",
+  "Fallback.InvalidRegex": "Error reading regular expression in configuration.\n{0}",
+  "Fallback.AssetNotFound": "Object \"{0}\" from asset bundle \"{1}\" not found.\n{2}",
+  "Fallback.InvalidConfiguration": "Error reading the configuration file.\n{0}\nException:\n{1}\nStack trace:\n{2}",
+  "Replacement.InvalidRegex": "Error reading regular expression in configuration.\n{0}",
+  "Replacement.AssetNotFound": "Object \"{0}\" from asset bundle \"{1}\" not found.\n{2}",
+  "Replacement.InvalidConfiguration": "Error reading the configuration file.\n{0}\nException:\n{1}\nStack trace:\n{2}",
+  "Debug.TextMeshPro.OnObjectEnabled": "TMP_Text \"{0}\" - {1} - \"{2}\"",
+  "Debug.Text.OnObjectEnabled": "Text \"{0}\" - {1} - \"{2}\""
+}
