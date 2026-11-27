@@ -109,7 +109,7 @@ Assets must be of type `Font` (for `Text` objects) or `TMP Font Asset` (for `Tex
 Instructions for creating an asset bundle:
 1. Install [Unity](https://unity.com/releases/editor/archive) (the same version as the game is recommended).
 2. Create an empty project (3D Built-In Render Pipeline).
-3. Import the [example package](https://github.com/TimofeyTanuki/Tanuki.Atlyss.FontAssetsManager/tree/main/Example).
+3. Import the [example package](https://github.com/TimofeyTanuki/Tanuki.Atlyss.FontAssetsManager/tree/main/Examples).
 4. Create a dirrectory for asset bundle files in your project and add a label to it.
 5. Place the file with your font in the directory.
 6. Use the `Unicode List Extractor` tool (`Tools > Fonts`) to create a file with the characters supported by the font.
